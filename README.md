@@ -1,81 +1,143 @@
+<div align="center">
+
 # Open Forensics
 
-A powerful, browser-based image forensic analysis tool.
+*A powerful, browser-based image forensic analysis tool.*
+
+</div>
 
 Open Forensics provides a suite of advanced image analysis tools designed to detect digital manipulation, hidden information, and structural anomalies in photos. Built with a modern, high-contrast, and responsive interface, the entire analysis pipeline runs securely and entirely within your browser.
 
+---
+
 ## Key Features
 
-### Error Level Analysis (ELA)
+<table>
+<tr>
+<td>
+
+**Error Level Analysis (ELA)**
+
 Highlights areas of an image that are at different compression levels, helping identify spliced or pasted elements.
 
-![ELA Screenshot](path/to/ela_screenshot.png)
+</td>
+<td>
 
-### Clone Detection
+**Clone Detection**
+
 Detects regions that have been copied and pasted within the same image (cloning/stamping).
 
-![Clone Detection Screenshot](path/to/clone_screenshot.png)
+</td>
+</tr>
 
-### Noise Analysis
+<tr>
+<td>
+
+**Noise Analysis**
+
 Enhances and isolates image noise patterns to reveal inconsistencies where manipulation or airbrushing may have occurred.
 
-![Noise Analysis Screenshot](path/to/noise_screenshot.png)
+</td>
+<td>
 
-### Level Sweep
+**Level Sweep**
+
 Sweeps through image intensity levels to uncover hidden details, subtle edges, or suppressed information.
 
-![Level Sweep Screenshot](path/to/sweep_screenshot.png)
+</td>
+</tr>
 
-### Luminance Gradient
+<tr>
+<td>
+
+**Luminance Gradient**
+
 Visualizes structural changes in brightness gradients to detect lighting inconsistencies.
 
-![Luminance Gradient Screenshot](path/to/luminance_screenshot.png)
+</td>
+<td>
 
-### Principal Component Analysis (PCA)
+**Principal Component Analysis (PCA)**
+
 Extracts distinct structural features from the image to highlight irregularities and edge tampering.
 
-![PCA Screenshot](path/to/pca_screenshot.png)
+</td>
+</tr>
 
-### Thumbnail Extraction
+<tr>
+<td>
+
+**Thumbnail Extraction**
+
 Recovers original, unaltered thumbnails often embedded by the camera, which can reveal what the image looked like before editing.
 
-![Thumbnail Extraction Screenshot](path/to/thumbnail_screenshot.png)
+</td>
+<td>
 
-### Geo Tags
+**Geo Tags**
+
 Extracts hidden GPS coordinates and provides a direct link to view the location on a map.
 
-![Geo Tags Screenshot](path/to/geo_screenshot.png)
+</td>
+</tr>
 
-### Meta Data (EXIF)
+<tr>
+<td>
+
+**Meta Data (EXIF)**
+
 Analyzes detailed camera data, timestamps, software signatures, and capture settings.
 
-![Meta Data Screenshot](path/to/exif_screenshot.png)
+</td>
+<td>
 
-### String Extraction
+**String Extraction**
+
 Extracts hidden text strings embedded deep within the binary file data.
 
-![String Extraction Screenshot](path/to/strings_screenshot.png)
+</td>
+</tr>
+</table>
+
+---
+
+## Screenshots
+
+<img width="1887" height="862" alt="image" src="https://github.com/user-attachments/assets/14a63a56-0d4d-4989-bf6a-911c21147938" />
+<img width="1892" height="837" alt="image" src="https://github.com/user-attachments/assets/9b5acea0-50e2-438f-9176-85760fce28ed" />
+<img width="1897" height="837" alt="image" src="https://github.com/user-attachments/assets/a8acbd3f-3af0-476d-8ad3-40b78fbcc5e9" />
+<img width="1897" height="837" alt="image" src="https://github.com/user-attachments/assets/3f727929-105e-445e-be80-d2218cd5ba62" />
+<img width="1901" height="837" alt="image" src="https://github.com/user-attachments/assets/8c55417e-10ed-44cb-a8fc-22ef35ee824d" />
+
+---
 
 ## Privacy & Security
 
 **100% Client-Side Processing:** Your privacy is guaranteed. Images are processed locally by your computer's browser. They are never uploaded to any server or cloud service.
 
+---
+
 ## Setup & Installation
 
 To run Open Forensics locally on your machine:
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+**Install dependencies**
 
-2. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+```bash
+npm install
+```
 
-3. **Open the app:**
-   Navigate to `http://localhost:5173` in your preferred web browser.
+**Start the development server**
+
+```bash
+npm run dev
+```
+
+**Open the app**
+
+Navigate to `http://localhost:5173` in your preferred web browser.
+
+---
 
 ## Usage
 
@@ -83,6 +145,8 @@ To run Open Forensics locally on your machine:
 2. Select any tool from the sidebar to begin analysis.
 3. Use the control panel at the bottom to adjust tool-specific settings (like opacity, intensity, or thresholds) in real-time.
 4. Toggle between Light and Dark mode using the sun/moon icon in the header for optimal viewing contrast.
+
+---
 
 ## Disclaimer
 
