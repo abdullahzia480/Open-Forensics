@@ -103,11 +103,11 @@ Extracts hidden text strings embedded deep within the binary file data.
 
 ## Screenshots
 
-<img width="1887" height="862" alt="image" src="https://github.com/user-attachments/assets/14a63a56-0d4d-4989-bf6a-911c21147938" />
-<img width="1892" height="837" alt="image" src="https://github.com/user-attachments/assets/9b5acea0-50e2-438f-9176-85760fce28ed" />
-<img width="1897" height="837" alt="image" src="https://github.com/user-attachments/assets/a8acbd3f-3af0-476d-8ad3-40b78fbcc5e9" />
-<img width="1897" height="837" alt="image" src="https://github.com/user-attachments/assets/3f727929-105e-445e-be80-d2218cd5ba62" />
-<img width="1901" height="837" alt="image" src="https://github.com/user-attachments/assets/8c55417e-10ed-44cb-a8fc-22ef35ee824d" />
+<img width="1892" height="851" alt="image" src="https://github.com/user-attachments/assets/09a651b2-4985-4982-925d-5098242f2fc4" />
+<img width="1896" height="842" alt="image" src="https://github.com/user-attachments/assets/1c713550-680a-4910-bce9-fb55f701f38b" />
+<img width="1900" height="845" alt="image" src="https://github.com/user-attachments/assets/2e2a4002-4701-48f7-b47d-de1e83653dc0" />
+<img width="1902" height="840" alt="image" src="https://github.com/user-attachments/assets/960873c1-ed60-442c-a5e5-e911766659f1" />
+<img width="1902" height="846" alt="image" src="https://github.com/user-attachments/assets/fe7e38af-8053-4f0b-9eb9-cf4ad50ab54f" />
 
 ---
 
@@ -150,4 +150,13 @@ Navigate to `http://localhost:5173` in your preferred web browser.
 
 ## Disclaimer
 
-While Open Forensics may appear visually or functionally similar to the popular tool "Forensically", **this is a completely separate and independent project**. The author of Forensically has not released their tool as open-source code. Open Forensics was built independently from the ground up to provide a modern, accessible, and open alternative for image analysis.
+Open Forensics is a custom-built, client-side digital forensics application. All core analytical modules, including Error Level Analysis (ELA), Clone Detection, Luminance Gradients, and Noise Analysis, were developed entirely from scratch while Open Forensics may appear visually or functionally similar to the popular tool "Forensically", **this is a completely separate and independent project**. The author of Forensically has not released their tool as open-source code.The custom interface and all underlying algorithms in this repository were researched from theoretical concepts and implemented independently.
+
+---
+
+## Future Roadmap
+
+The next major phase of development will focus on implementing algorithmic detection modules for AI-generated images and synthetic media.
+If you are a researcher or developer interested in collaborating on media forensics or AI detection, please reach out.
+
+---
