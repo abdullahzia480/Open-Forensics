@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Forensics Lab</title>
+    <script type="module" crossorigin src="/assets/index-C0mNoh3z.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-WbzwuBkG.css">
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <div>
+          <h1>Photo Forensics Lab</h1>
+          <p class="subtitle">Rebuilt from Forensically algorithms + local bundle reference</p>
+        </div>
+        <div class="header-actions">
+          <label class="btn primary">
+            Open image
+            <input id="file-input" type="file" accept="image/*" hidden />
+          </label>
+          <a class="btn ghost" href="/forensically/index.html" target="_blank" rel="noreferrer"
+            >Original bundle mirror</a
+          >
+        </div>
+      </header>
+      <main class="layout">
+        <aside class="sidebar" id="tool-list"></aside>
+        <section class="workspace">
+          <div class="canvas-wrap">
+            <canvas id="view-canvas"></canvas>
+            <p id="empty-state">Open an image to start forensic analysis.</p>
+          </div>
+          <div class="controls" id="controls"></div>
+          <div class="panel hidden" id="text-panel"></div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
